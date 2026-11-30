@@ -9,7 +9,10 @@ import {
 	BulletContainer,
 	BulletBox,
 } from "@site/src/components/commons/BulletBox";
+
 import VideoPrivacy from "video-privacy";
+import useBaseUrl from "@docusaurus/useBaseUrl";
+import styles from "@site/src/css/video.module.css";
 
 # Electronic Lab Notebooks (ELNs)
 
@@ -29,12 +32,12 @@ Bringing advances in information technology to our labs (smartlab) does not nece
 	customInfoClass={styles.videoInfo}
 >
 	<iframe
-		width="860"
-		height="484"
-		src="https://www.youtube.com/watch?v=QQ_D9m9Ot54"
-		frameborder="0"
-		allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-		allowfullscreen
+		width="800"
+		height="450"
+		src="https://www.youtube.com/embed/QQ_D9m9Ot54?si=o9AbgnpUh_WuItg6"
+		frameBorder="0"
+		allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+		allowFullScreen
 	></iframe>
 </VideoPrivacy>
 
