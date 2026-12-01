@@ -6,6 +6,9 @@ nfdi4chem-tags: [data_organisation, data_storage, repositories]
 slug: "/repositories"
 ---
 
+import VideoPrivacy from "video-privacy";
+import styles from "@site/src/css/video.module.css";
+
 ## Introduction
 
 Research data repositories are locations where digital objects are stored and made available to the public. They can be regarded as the core of research data sharing as they provide platforms to store, curate, publish, archive, preserve, and access data. Pre-print servers can also be considered as repositories, although these are tailored toward scientific articles rather than research data.
@@ -16,6 +19,25 @@ Repositories can be classified mainly according to:
 - the domain of the data contained (discipline-specific or generic repositories),
 
 Repositories can be hosted at institutional servers or are provided by broader organisations or consortia such as NFDI4Chem. The use of repositories is essential for data deposition according to the [FAIR Data Principles](/docs/fair).
+
+<VideoPrivacy
+	cookie
+	cookieName="n4cVideoPrivacy"
+	width={800}
+	info="YouTube uses cookies and stores personal data. To view embedded videos from YouTube, please indicate your consent to load this video from an external source. Your decision will be saved for this session."
+	buttonText="I agree"
+	customButtonClass="button button--primary"
+	customInfoClass={styles.videoInfo}
+>
+	<iframe
+		width="800"
+		height="450"
+		src="https://www.youtube.com/embed/71-NouknN1U?si=8zucHFl2Z8wilIB7"
+		frameBorder="0"
+		allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+		allowFullScreen
+	></iframe>
+</VideoPrivacy>
 
 ## How do repositories work?
 

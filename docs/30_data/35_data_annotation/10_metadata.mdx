@@ -3,6 +3,9 @@ title: "Metadata / MIChI"
 slug: "/metadata"
 ---
 
+import VideoPrivacy from "video-privacy";
+import styles from "@site/src/css/video.module.css";
+
 # Metadata and Minimum Information
 
 ## Metadata and their schemas
@@ -11,6 +14,25 @@ Metadata can be described as "data about data", i.e. structured information that
 Some exemplary metadata fields are: title, keywords, acquisition method / analytical technique, and the list continues. Metadata should be supported by controlled vocabularies (ideally [ontologies](/docs/ontology)), and/or [data formats](/docs/data_formats).
 
 Metadata gets more specialized as the domain it describes does, where the hierarchy of domains can correspond to a hierarchical metadata structure: from a more generic, completely domain-independent metadata layer, to the most method- and application-specific ones.
+
+<VideoPrivacy
+	cookie
+	cookieName="n4cVideoPrivacy"
+	width={800}
+	info="YouTube uses cookies and stores personal data. To view embedded videos from YouTube, please indicate your consent to load this video from an external source. Your decision will be saved for this session."
+	buttonText="I agree"
+	customButtonClass="button button--primary"
+	customInfoClass={styles.videoInfo}
+>
+	<iframe
+		width="800"
+		height="450"
+		src="https://www.youtube.com/embed/q4DvVLT3-h4?si=7FUyExmyZli-SGdz"
+		frameBorder="0"
+		allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+		allowFullScreen
+	></iframe>
+</VideoPrivacy>
 
 ### Domain-Independent Metadata: {#independent}
 
